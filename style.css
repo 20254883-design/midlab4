@@ -1,0 +1,77 @@
+body{
+    background-color: aliceblue;
+    padding: 0%;
+    margin: 400px;
+    margin-top: 10px
+    
+}
+#header{
+    margin: 10px;
+    text-align: center;
+    
+}
+fieldset{
+    border: 20%;
+    border-radius: 10px;
+    background-color: bisque;
+    font-size: larger;
+}
+legend{
+    font-size: larger;
+    font-weight: bolder;
+}
+.info {
+    width: 75%;
+    margin-left: 10px;
+    box-sizing: border-box;
+    font-size: 14pt;
+    font-family: 'Times New Roman', Times, serif;
+}
+.info2{
+    width: 75%;
+    margin-left: 10px;
+    box-sizing: border-box;
+    font-size: 14pt; 
+    font-family: 'Times New Roman', Times, serif;
+}
+#country{
+    width: 20%;
+    margin-left: 10px;
+    box-sizing: border-box;
+    font-size: 14pt;
+    font-family: 'Times New Roman', Times, serif;
+}
+#bio{
+    width: 75%;
+}
+
+::placeholder{
+    font-style: italic;
+    font-size: 14pt;
+
+}
+
+#submit{
+    background-color:blue;
+    color:aliceblue;
+    font-size: larger;
+    width: 20%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#reset{
+    background-color: aliceblue;
+    color: red;
+    font-size: larger;
+    width: 20%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+#submit:hover{
+    background-color: darkblue;
+    color: aliceblue;
+}
+#reset:hover{
+    background-color: red;
+    color: aliceblue;
+}

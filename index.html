@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MidLab 4</title>
+    <link rel="stylesheet" href="style.css">
+
+   
+</head>
+<body>
+    <form>
+            <h1 id="header">User Registration Form</h1>
+             <fieldset>
+                 <legend>Personal Information</legend>
+            
+                 Full Name:
+                 <br><input type="text" placeholder="Enter your First Name" class="info" required><br>
+                 <BR>
+                 Age:<br><input type="number" placeholder= "Enter Your Age"  class="info" min="1" max="120" required><br>
+                 <br>
+                 Email:<br><input type="email" placeholder="Enter your Email" class="info" required><br>
+                 <br>
+                 Password:<br><input type="password" placeholder="Enter your Password" class="info" required><br>
+             </fieldset>
+            </form>
+             <br>
+             <form>
+                <fieldset>
+                    <legend>Preference</legend>
+                    Gender
+                    <br><input type="radio" name="gender"> Male<br>
+                    <input type="radio" name="gender"> Female<br>
+                         <BR>
+                    Hobbies<br>
+                         <input type="checkbox">Travelling<br>
+                        <input type="checkbox">Hiking<br> 
+                       <input type="checkbox">Gaming<br> 
+                       <input type="checkbox">Cycling<br>
+                         <br>
+                         Country<br>
+                        <select id="country">
+                            <option value="" disabled selected >Select a Country</option>
+                            <option value="Phillipines">Phillipines</option>
+                            <option value="Canada">Canada</option>
+                            <option value="America">America</option>
+                            <option value="Brazil">Brazil</option>
+                        </select><br>
+                         <br>
+                         Short Bio
+                        <br><textarea id="bio" rows="6" placeholder="Tell us about yourself" maxlength="120"></textarea><br>
+                        <button id="reset" value="reset">Reset</button>
+                        <button id="submit" value="submit">Sumbit</button>
+                    
+                </fieldset>
+               
+             </form>
+</body>
+</html>
+
+
+
+
+
+
