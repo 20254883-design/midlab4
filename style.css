@@ -1,8 +1,11 @@
 body{
     background-color: aliceblue;
-    padding: 0%;
-    margin: 400px;
+    padding: 0;
+    margin: 0;
     margin-top: 10px
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
     
 }
 #header{
